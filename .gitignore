@@ -1,0 +1,9 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Tooling / editor runtime files
+.playwright-mcp/
+.github/modernize/
+.vscode/
